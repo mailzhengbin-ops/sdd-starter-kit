@@ -35,11 +35,11 @@ docs/
 │
 └── domains/
     ├── README.md
-    ├── user/
+    ├── role/
     │   └── domain-model.md
-    ├── content/
+    ├── deck/
     │   └── domain-model.md
-    └── recitation/
+    └── payment/
         └── domain-model.md
 ```
 
