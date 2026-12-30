@@ -13,28 +13,12 @@
 
 ## 3. 对接资料
 
+开发前仔细必须阅读
 | 资料 | 索引 |
 |---|---|
 | Skill| `xunhupay-payment` |
 | SDK | `/docs/domains/payment/SDK` |
 | API 文档 | [发起支付接口](https://www.xunhupay.com/doc/api/pay.html) · [订单查询接口](https://www.xunhupay.com/doc/api/search.html) · [退款接口](https://www.xunhupay.com/doc/api/refund.html) |
-
-
-## 2. SDK
-使用项目提供的虎皮椒 PHP SDK（demo作为参考），优先复用 SDK 中的工具类和方法，不重复实现签名生成、HTTP 请求等功能。
-
-## 2. 官方文档
-
-开发前必须阅读官方文档，以官方文档为唯一接口依据。
-
-| 文档 | 地址 |
-|---|---|
-| 文档首页 | https://www.xunhupay.com/doc/ |
-| 准备工作 | https://www.xunhupay.com/doc/prepare.html |
-| 发起支付 | https://www.xunhupay.com/doc/api/pay.html |
-| 订单查询 | https://www.xunhupay.com/doc/api/search.html |
-| 退款接口 | https://www.xunhupay.com/doc/api/refund.html |
-
 
 ## 3. 开发要求
 
