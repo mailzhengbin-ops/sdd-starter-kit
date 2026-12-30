@@ -17,14 +17,29 @@ SDD Starter Kit 是一个面向 AI 的结构化规范文档组织方式，提供
 ```text
 docs/
 ├── README.md
-├── product/
-│   ├── SPEC.md              
-│   ├── overview.md
-│   └── pages/
-└── domain/
-    ├── deck.md
-    ├── RBAC.md
-    └── recitation.md
+├── overview.md
+│
+├── pages/
+│   ├── app/
+│   │   ├── home.md
+│   │   ├── select.md
+│   │   ├── statistics.md
+│   │   └── profile.md
+│   │
+│   └── admin/
+│       ├── dashboard.md
+│       ├── users.md
+│       ├── decks.md
+│       └── settings.md
+│
+└── domains/
+    ├── README.md
+    ├── user/
+    │   └── domain-model.md
+    ├── content/
+    │   └── domain-model.md
+    └── recitation/
+        └── domain-model.md
 ```
 
 ## 使用方法
