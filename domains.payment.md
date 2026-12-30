@@ -77,3 +77,25 @@
 - 支付接口与业务逻辑职责分离。
 - 敏感配置安全管理。
 - 遵循项目现有架构和代码规范。
+
+```php
+// 1. 准备 API 请求参数
+$datas = [
+'appid' => '你的AppID',
+'trade_order_id' => 'ORDER123',
+'total_fee' => '10.00',
+'title' => '商品名称',
+'notify_url' => 'https://example.com/notify',
+'return_url' => 'https://example.com/return',
+];
+
+// 2. 生成签名
+$hashkey = '你的AppSecret';
+
+$datas['hash'] = generate_xh_hash($datas, $hashkey);
+
+// 3. 发送 API 请求
+$url = '虎皮椒统一下单接口地址';
+
+$response = XH_Payment_Api::http_post($url, $datas);
+```
