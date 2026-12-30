@@ -1,6 +1,6 @@
 # 虎皮椒支付集成规范
 
-## 1. 基本信息
+## 1. 支付服务
 
 本项目使用虎皮椒（XunhuPay）作为第三方支付服务商，通过其官方支付 API 完成支付集成。
 
@@ -13,6 +13,9 @@
 
 本项目使用虎皮椒支付作为第三方支付服务商，为用户提供在线支付功能。
 
+## 2. SDK
+使用项目提供的虎皮椒 PHP SDK（demo作为参考），优先复用 SDK 中的工具类和方法，不重复实现签名生成、HTTP 请求等功能。
+
 ## 2. 官方文档
 
 开发前必须阅读官方文档，以官方文档为唯一接口依据。
@@ -24,6 +27,7 @@
 | 发起支付 | https://www.xunhupay.com/doc/api/pay.html |
 | 订单查询 | https://www.xunhupay.com/doc/api/search.html |
 | 退款接口 | https://www.xunhupay.com/doc/api/refund.html |
+
 
 ## 3. 开发要求
 
