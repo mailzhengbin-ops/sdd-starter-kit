@@ -99,3 +99,5 @@ $url = '虎皮椒统一下单接口地址';
 
 $response = XH_Payment_Api::http_post($url, $datas);
 ```
+
+## API 工具类（API Helper Class）
