@@ -20,13 +20,14 @@ docs/
 ├── overview.md
 │
 ├── pages/
+│   ├── README.md
 │   ├── app/
 │   │   ├── home.md
 │   │   ├── select.md
 │   │   ├── statistics.md
 │   │   └── profile.md
-│   │
 │   └── admin/
+│       ├── README.md
 │       ├── dashboard.md
 │       ├── users.md
 │       ├── decks.md
