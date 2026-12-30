@@ -1,4 +1,4 @@
-## 页面驱动式功能设计（Page-Driven Feature Design）
+## 页面驱动式设计（Page-Driven Feature Design）
 
 以页面为组织单位，通过拆解页面模块，逐步描述各模块的功能、职责及交互行为，从而构建完整的应用功能结构。
 
