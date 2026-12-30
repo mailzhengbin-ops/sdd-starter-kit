@@ -1,4 +1,4 @@
-随机抽背
+随机抽背，顺序，乱序
 
 ## 页面驱动式开发文档（Page-Driven Development Documentation）
 
