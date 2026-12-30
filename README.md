@@ -22,7 +22,7 @@ docs/
 ├── pages/
 │   ├── README.md
 │   ├── app/
-│   │   ├── home.md
+│   │   ├── index.md
 │   │   ├── select.md
 │   │   ├── statistics.md
 │   │   └── profile.md
