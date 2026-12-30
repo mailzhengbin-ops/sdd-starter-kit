@@ -4,14 +4,14 @@
 
 本项目使用虎皮椒（XunhuPay）作为第三方支付服务商，通过其官方支付 API 完成支付集成。
 
-| 配置项 | 内容 |
+## 对接支持
+| 资源 | 查看位置 |
 |---|---|
-| 支付服务商 | 虎皮椒支付（XunhuPay） |
-| 集成方式 | 第三方支付 API |
-| 官方文档 | https://www.xunhupay.com/doc/ |
-| 接口协议 | 以官方文档为准 |
+| Skill | `skills/xunhupay/` |
+| SDK | `packages/xunhupay/` |
+| API 文档 | [支付接口](官方文档地址1) · [订单查询](官方文档地址2) · [退款接口](官方文档地址3) |
+| Demo | `packages/xunhupay/examples/` |
 
-本项目使用虎皮椒支付作为第三方支付服务商，为用户提供在线支付功能。
 
 ## 2. SDK
 使用项目提供的虎皮椒 PHP SDK（demo作为参考），优先复用 SDK 中的工具类和方法，不重复实现签名生成、HTTP 请求等功能。
