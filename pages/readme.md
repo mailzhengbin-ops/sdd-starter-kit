@@ -38,10 +38,10 @@
 
 | 注解声明 | 含义 | value示例 |
 |---|---|---|
-| `@Layout(value)` | 该部分采用什么布局方式 | 采用两列网格布局，左右占比4:6 |
-| `@Component(value)` | 该部分由哪些 UI 组件实现 | 使用ScrollArea、Collapsible、Checkbox组件构建一个卡组树选择器 |
-| `@Default(value)` | 该部分的默认状态是什么 | 默认为选中状态 |
-| `@Action(value)` | 该部分如何交互，以及交互后产生什么效果 | 点击卡组卡片后，dialog弹出卡组详情页 |
+| `@Layout(scope, value)` | 该部分采用什么布局方式 | 采用两列网格布局，左右占比4:6 |
+| `@Component(scope, value)` | 该部分由哪些 UI 组件实现 | 使用ScrollArea、Collapsible、Checkbox组件构建一个卡组树选择器 |
+| `@Default(scope, value)` | 该部分的默认状态是什么 | 默认为选中状态 |
+| `@Action(scope, value)` | 该部分如何交互，以及交互后产生什么效果 | 点击卡组卡片后，dialog弹出卡组详情页 |
 ## 注解作用域规则
 
 ### 默认作用域
