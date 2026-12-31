@@ -1,6 +1,6 @@
 随机抽背，顺序，乱序
 
-## 页面驱动式的需求文档（Page-Driven Development Documentation）
+## 页面驱动式的需求文档
 
 > 核心理念：页面汇聚模块，模块承载需求，需求驱动开发。
 
