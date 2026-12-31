@@ -1,6 +1,6 @@
-## 关于 SDD Starter Kit
+## SDD Starter Kit
 
-SDD Starter Kit 是一个面向 AI 的结构化规范文档组织方式，提供一套可直接复用的规范模板，帮助您构建更符合您意图、更可靠的产品
+SDD Starter Kit 是一个面向 AI 的需求文档脚手架，提供一套可直接复用的需求模板，帮助您构建更符合您意图的产品。
 
 > 本项目不是类似 `Superpowers` 或 `mattpocock/skills` 的 AI 工作流。而是解决在动手之前的工作，帮助您把将脑海中的产品构想转化为结构化、AI易读的规范文档。
 
