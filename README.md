@@ -2,7 +2,8 @@
 
 SDD Starter Kit 是一个面向 AI 的需求文档脚手架，提供一套可直接复用的需求模板，帮助您构建更符合您意图的产品。
 
-> 本项目不是类似 `Superpowers` 或 `mattpocock/skills` 的 AI 工作流。而是解决在动手之前的工作，帮助您把将脑海中的产品构想转化为结构化、AI易读的规范文档。
+> 本项目并非类似 Superpowers 或 mattpocock/skills 的 AI 工作流，而是专注于开发前阶段，将产品构想转化为结构化、AI 易读的规范文档。
+
 
 ## 特点
 
