@@ -1,11 +1,11 @@
 # 选卡页面
 ## 学习
+用户通过内容选择器（ContentSelector），勾选本次需要抽背的内容，支持选择整个卡组、子卡组或单张卡片。
 @Layout(TwoColumn(6:5))
-@Action(click(Dialog(ContentSelector)))
-### 我的卡组
-@Component(用ScrollArea、Collapsible、Checkbox构建Content Selector): 
+@Action(click(open(内容选择器)))
 
-### 
+### 我的卡组
+### 错题本
 
 ## 卡组仓库
 
