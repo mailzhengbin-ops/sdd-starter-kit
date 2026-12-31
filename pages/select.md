@@ -3,7 +3,7 @@
 @Layout: Card Grid
 @Interaction: 用户点击后弹出Dialog
 ### 我的卡组
-@Component(Deck Tree Selector): ScrollArea+ Collapsible + Checkbox
+@Component(用ScrollArea、Collapsible、Checkbox构建Content Selector): 
 
 ### 错题卡组
 
