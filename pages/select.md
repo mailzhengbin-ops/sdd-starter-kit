@@ -1,11 +1,11 @@
 # 选卡页面
-## 任务
-@Layout: Card Grid
-@Interaction: 用户点击后弹出Dialog
+## 学习
+@Layout(TwoColumn(6:5))
+@Action(click(Dialog(ContentSelector)))
 ### 我的卡组
 @Component(用ScrollArea、Collapsible、Checkbox构建Content Selector): 
 
-### 错题卡组
+### 
 
 ## 卡组仓库
 
