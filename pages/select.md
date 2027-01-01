@@ -7,18 +7,20 @@
 
 > 内容选择器基于ScrollArea/Collapsible/Checkbox/Sheet构建
 
-### 我的卡组
-### 错题本
+### 当前卡组
+
+### 错题回顾
 
 ## 卡组仓库
 
-用户在此选择要抽背的卡组
+用户在此选择要抽背的卡组并设为当前学习卡组
+
 @Component: Tabs
+@Interaction: 用户点击某一卡组后弹出dialog卡组详情页，用户确认后选择
 
 ### 系统卡组
 
-@Layout: Two-Column
-@Interaction: 用户点击某一卡组后弹出dialog卡组详情页，用户确认后选择
+
 
 ### 用户卡组
 
