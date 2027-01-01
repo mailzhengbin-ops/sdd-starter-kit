@@ -5,6 +5,8 @@
 @Layout(TwoColumn(6:5))
 @Action(click(open(内容选择器)))
 
+> 内容选择器基于ScrollArea/Collapsible/Checkbox/Sheet构建
+
 ### 我的卡组
 ### 错题本
 
